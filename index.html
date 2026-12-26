@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jianteng Chen (陈建腾)</title>
+  <meta name="description" content="Jianteng Chen is an algorithm engineer at NIO working on video world models for autonomous driving, multi-view video generation, and 3D/4D reconstruction.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,650;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="intro" id="about">
+      <div>
+        <h1>Jianteng Chen</h1>
+        <p class="zh-name">陈建腾</p>
+        <p>I'm an algorithm engineer at <a href="https://www.nio.com/">NIO</a>, where I build video world models for autonomous driving. My work focuses on multi-view video generation for closed-loop simulation. Given a planned trajectory, our models predict what each camera on the vehicle would see next.</p>
+        <p>I previously worked on neural rendering and driving simulation as a research intern at Tsinghua University's Institute for AI Industry Research (AIR) and Great Bay University. I received my B.Eng. from Beijing Institute of Technology in 2025 and spent a semester at the Hong Kong University of Science and Technology.</p>
+        <p class="links">
+          <a href="mailto:chenjiantengx@gmail.com">Email</a>
+          <a href="https://scholar.google.com/citations?user=4r5K1aYAAAAJ">Scholar</a>
+          <a href="https://github.com/jiantengchen">GitHub</a>
+          <a href="https://www.linkedin.com/in/jiantengchen">LinkedIn</a>
+        </p>
+        <div class="meta">
+          <div>
+            <h2>Interests</h2>
+            <ul>
+              <li>Video World Models</li>
+              <li>Multi-View Video Generation</li>
+              <li>3D/4D Reconstruction</li>
+              <li>Autonomous Driving</li>
+            </ul>
+          </div>
+          <div>
+            <h2>Education</h2>
+            <ul>
+              <li>BEng in Cyberspace SciTech<br>Beijing Institute of Technology, 2021–2025</li>
+              <li>Exchange Program in Computer Science<br>Hong Kong University of Science and Technology, 2024</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <img class="photo" src="images/avatar.jpg" alt="Jianteng Chen">
+    </header>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li>2026/04 - 🎉 <a href="https://wuzirui.github.io/gs-ssr/">GS-SSR</a> is accepted by <strong>SAD Workshop @ CVPR 2026</strong>.</li>
+        <li>2025/01 - 🎉 <a href="https://robostudioapp.com/">Robo-GS</a> is accepted by <strong>ICRA</strong> 2025.</li>
+        <li>2024/09 - I have joined NIO Inc. at Shanghai as an engineering intern.</li>
+        <li>2024/09 - 🤖 <a href="https://robostudioapp.com/">Robostudio</a> is now available online. Visit our project page for more information.</li>
+        <li>2024/03 - 🥳 <a href="https://junchenliu77.github.io/Rip-NeRF/">Rip-NeRF</a> is accepted by <strong>SIGGRAPH</strong> 2024.</li>
+        <li>2023/07 - 🏆 <a href="https://open-air-sun.github.io/mars/">MARS</a> is accepted by <strong>CICAI</strong> 2023 and won best paper runner-up award.</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <article class="paper" id="gs-ssr">
+        <a href="https://wuzirui.github.io/gs-ssr/">
+          <img src="images/gs-ssr.png" alt="GS-SSR teaser">
+        </a>
+        <div>
+          <h3><a href="https://wuzirui.github.io/gs-ssr/">3D Gaussian Inverse Rendering with Approximated Global Illumination</a></h3>
+          <p class="authors">Zirui Wu, <strong>Jianteng Chen</strong>, Laijian Li, Shaoteng Wu, Zhikai Zhu, Kang Xu, Martin R. Oswald, Jie Song</p>
+          <p class="venue">SAD Workshop @ CVPR 2026</p>
+          <p class="summary">3D Gaussian inverse rendering with approximated global illumination via screen-space ray tracing.</p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/abs/2504.01358">PDF</a>
+            <a href="https://github.com/wuzirui/gs-ssr">Code</a>
+            <a href="files/gs-ssr.bib">Cite</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="paper" id="robo-gs">
+        <a href="https://robostudioapp.com/">
+          <img src="images/robo-gs.png" alt="Robo-GS teaser">
+        </a>
+        <div>
+          <h3><a href="https://robostudioapp.com/">Robo-GS: A Physics Consistent Spatial-Temporal Model for Robotic Arm with Hybrid Representation</a></h3>
+          <p class="authors">Haozhe Lou*, Yurong Liu*, Yike Pan*, Yiran Geng*, <strong>Jianteng Chen*</strong>, Wenlong Ma, Chenglong Li, Lin Wang, Hengzhen Feng, Lu Shi, Liyi Luo, Yongliang Shi</p>
+          <p class="venue">ICRA 2025</p>
+          <p class="summary">A Real2Sim pipeline with a hybrid representation model that integrates mesh geometry, 3D Gaussian kernels, and physics attributes to enhance the digital asset representation of robotic arms is proposed.</p>
+          <p class="paper-links">
+            <a href="https://www.arxiv.org/abs/2408.14873">PDF</a>
+            <a href="https://robostudioapp.com/">Code</a>
+            <a href="files/robo-gs.bib">Cite</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="paper" id="rip-nerf">
+        <a href="https://junchenliu77.github.io/Rip-NeRF/">
+          <img src="images/rip-nerf.png" alt="Rip-NeRF teaser">
+        </a>
+        <div>
+          <h3><a href="https://junchenliu77.github.io/Rip-NeRF/">Rip-NeRF: Anti-aliasing Radiance Fields with Ripmap-Encoded Platonic Solids</a></h3>
+          <p class="authors">Junchen Liu*, Wenbo Hu*, Zhuo Yang*, <strong>Jianteng Chen</strong>, Guoliang Wang, Xiaoxue Chen, Yantong Cai, Huan-ang Gao, Hao Zhao</p>
+          <p class="venue">SIGGRAPH 2024</p>
+          <p class="summary">A Ripmap-Encoded Platonic Solid representation to precisely and efficiently featurize 3D anisotropic areas, achieving high-fidelity anti-aliasing renderings and excelling in the fine details of repetitive structures and textures.</p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/abs/2405.02386">PDF</a>
+            <a href="https://github.com/JunchenLiu77/Rip-NeRF">Code</a>
+            <a href="https://drive.google.com/file/d/1lmLJ7VN-Fbyohgdcrl7WMDj3gPk3WgUg/edit">Dataset</a>
+            <a href="files/rip-nerf.bib">Cite</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="paper" id="mars">
+        <a href="https://open-air-sun.github.io/mars/">
+          <img src="images/mars.jpg" alt="MARS teaser">
+        </a>
+        <div>
+          <h3><a href="https://open-air-sun.github.io/mars/">MARS: An Instance-aware, Modular and Realistic Simulator for Autonomous Driving</a></h3>
+          <p class="authors">Zirui Wu, Tianyu Liu, Liyi Luo, Zhide Zhong, <strong>Jianteng Chen</strong>, Hongmin Xiao, Chao Hou, Haozhe Lou, Yuantao Chen, Runyi Yang, Yuxin Huang, Xiaoyu Ye, Zike Yan, Yongliang Shi, Yiyi Liao, Hao Zhao</p>
+          <p class="venue">CICAI 2023 (Oral &amp; Best Paper Runner-up Award)</p>
+          <p class="summary">An autonomous driving simulator based upon neural radiance fields (NeRFs) that allows flexible switching between different modern NeRF-related backbones, sampling strategies, input modalities, etc.</p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/pdf/2307.15058">PDF</a>
+            <a href="https://github.com/OPEN-AIR-SUN/mars">Code</a>
+            <a href="files/mars.bib">Cite</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-date">Aug 2025 – Present</div>
+        <div>
+          <p class="job-title">Associate Engineer</p>
+          <p class="job-org"><a href="https://www.nio.com/?noredirect=">NIO</a>, Shanghai, China</p>
+        </div>
+      </div>
+      <div class="job">
+        <div class="job-date">Sep 2024 – Aug 2025</div>
+        <div>
+          <p class="job-title">Internship</p>
+          <p class="job-org"><a href="https://www.nio.com/?noredirect=">NIO</a>, Shanghai, China</p>
+        </div>
+      </div>
+      <div class="job">
+        <div class="job-date">Apr 2024 – Aug 2024</div>
+        <div>
+          <p class="job-title">Research Intern</p>
+          <p class="job-org"><a href="https://wanggcong.github.io/team.html">VGX Group, Great Bay University (GBU)</a></p>
+        </div>
+      </div>
+      <div class="job">
+        <div class="job-date">Apr 2023 – May 2024</div>
+        <div>
+          <p class="job-title">Research Intern</p>
+          <p class="job-org"><a href="https://air.tsinghua.edu.cn/">Institute for AI Industry Research (AIR), Tsinghua University</a>, Beijing, China</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
